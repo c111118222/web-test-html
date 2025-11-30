@@ -1,0 +1,152 @@
+/* 全域設定：字型＋背景顏色 */
+body {
+    font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f8fafc;
+    color: #222;
+}
+
+/* Hero 區塊：背景圖 + 置中 */
+.hero {
+    min-height: 100vh;
+    background-image: linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.7)
+    ),
+    url("images/bg-lab.jpg"); /* TODO: 換成自己的背景圖，例如 bg-shop.jpg */
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-inner {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 1.5rem;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    max-width: 600px;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+}
+
+.hero .btn-main {
+    padding: 0.75rem 2.5rem;
+    border-radius: 999px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border: 2px solid #fff;
+    background-color: transparent;
+    color: #fff;
+    transition: all 0.25s ease;
+}
+
+.hero .btn-main:hover {
+    background-color: #fff;
+    color: #111827;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* 導覽列 */
+.top-nav {
+    backdrop-filter: blur(12px);
+    background: rgba(15, 23, 42, 0.6);
+}
+
+.top-nav .navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.06em;
+}
+
+.top-nav .nav-link {
+    color: #e5e7eb;
+    margin: 0 0.25rem;
+}
+
+.top-nav .nav-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* 區塊標題 */
+.section-title {
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+.section-heading {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.section-desc {
+    color: #6b7280;
+    max-width: 540px;
+}
+
+/* 商品卡片 */
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    border-radius: 8px;
+}
+
+
+/* 購物車卡片 */
+.cart-card {
+    border-radius: 1.25rem;
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.12);
+    border: none;
+}
+
+.cart-total {
+    font-weight: 600;
+}
+
+/* 購買方式 / 聯絡資料卡片 */
+.contact-card {
+    border-radius: 1.25rem;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.16);
+    border: none;
+}
+
+footer {
+    padding: 1.5rem 0;
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
+
+/* 小螢幕調整 */
+@media (max-width: 576px) {
+    .hero-inner {
+        padding-top: 6rem;
+    }
+}
+.disclaimer-text {
+    color: red;
+    font-size: 14px;
+}
